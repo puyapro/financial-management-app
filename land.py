@@ -1133,9 +1133,18 @@ def app_page():
 # ============================================================
 # RUN
 # ============================================================
+# ui.run(
+#     title='مدیریت مالی',
+#     port=8080,
+#     reload=False,
+#     favicon='💰',
+#     storage_secret=STORAGE_SECRET,
+# )
+
 ui.run(
     title='مدیریت مالی',
-    port=8080,
+    host='0.0.0.0',
+    port=int(os.environ.get('PORT', 10000)),
     reload=False,
     favicon='💰',
     storage_secret=STORAGE_SECRET,
